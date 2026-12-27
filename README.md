@@ -2,8 +2,8 @@
 
 ## 1. Project Overview
 - **Project Name:** NimbusLab
-- **Name:** `<YOUR_FULL_NAME>`
-- **University Roll Number:** `<YOUR_ROLL_NO>`
+- **Name:** `Naveen Kumar Tiwari`
+- **University Roll Number:** `2500321530124`
 - **Problem Chosen:** Problem 1 · NimbusLab (A mini IaaS console)
 - **Summary:** A stateless multi-tenant mini IaaS console simulating VM placement, lifecycle, live migration, and billing.
 
@@ -114,7 +114,7 @@ npm run dev               # Starts UI on http://localhost:5173
 ## 7. Important Links
 - **Live Frontend Demo:** `<YOUR_VERCEL_URL>`
 - **Backend `/health`:** `<YOUR_RENDER_URL>/health`
-- **Public GitHub Repository:** `<YOUR_GITHUB_REPO_URL>`
+- **Public GitHub Repository:** https://github.com/monudevdil0301-ux/cloudhackhe
 - **Demo Video (2–3 min):** `<YOUR_YOUTUBE_OR_DRIVE_URL>`
 
 ---
