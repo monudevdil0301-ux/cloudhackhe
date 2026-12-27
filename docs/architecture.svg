@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+  <defs>
+    <style>
+      .bg { fill: #0b1020; }
+      .box { fill: #121931; stroke: #3b4b7e; stroke-width: 2; rx: 12; }
+      .accent { fill: #182240; stroke: #6366f1; stroke-width: 2; rx: 12; }
+      .db { fill: #12242d; stroke: #10b981; stroke-width: 2; rx: 12; }
+      .ai { fill: #23183b; stroke: #a855f7; stroke-width: 2; rx: 12; }
+      .title { font: 700 18px system-ui, sans-serif; fill: #e8edf8; }
+      .h { font: 700 14px system-ui, sans-serif; fill: #ffffff; }
+      .p { font: 400 12px system-ui, sans-serif; fill: #93a3c7; }
+      .tag { font: 600 11px system-ui, sans-serif; fill: #38bdf8; }
+      .arrow { stroke: #64748b; stroke-width: 2.2; fill: none; marker-end: url(#m); }
+    </style>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="960" height="440"/>
+  <text x="32" y="38" class="title">NimbusLab · Mini IaaS Console Architecture (Zero-Cost Cloud Stack)</text>
+  <text x="32" y="58" class="p">Stateless REST API · Persistent PostgreSQL State · Tenant Isolation · Event-Log Metering</text>
+
+  <!-- Client -->
+  <rect class="box" x="32" y="130" width="175" height="145" rx="12"/>
+  <text x="50" y="160" class="h">Students &amp; Admin</text>
+  <text x="50" y="180" class="tag">Browser Client</text>
+  <text x="50" y="205" class="p">• Host Dashboard</text>
+  <text x="50" y="223" class="p">• VM Lifecycle &amp; Migrate</text>
+  <text x="50" y="241" class="p">• Billing &amp; Heatmap</text>
+  <text x="50" y="259" class="p">• JWT Bearer Auth</text>
+
+  <!-- Frontend -->
+  <rect class="accent" x="255" y="130" width="195" height="145" rx="12"/>
+  <text x="273" y="160" class="h">Frontend (React + Vite)</text>
+  <text x="273" y="180" class="tag">Vercel Hobby · PaaS / Static</text>
+  <text x="273" y="205" class="p">• SPA Static Bundle</text>
+  <text x="273" y="223" class="p">• Global Edge CDN</text>
+  <text x="273" y="241" class="p">• VITE_API_URL env var</text>
+  <text x="273" y="259" class="p">• ₹0 / month (No Card)</text>
+
+  <!-- Backend -->
+  <rect class="accent" x="500" y="105" width="215" height="195" rx="12"/>
+  <text x="518" y="135" class="h">Backend API (Node/Express)</text>
+  <text x="518" y="155" class="tag">Render Free Web Service · PaaS</text>
+  <text x="518" y="180" class="p">• Stateless REST API</text>
+  <text x="518" y="198" class="p">• Best-Fit / First-Fit Engine</text>
+  <text x="518" y="216" class="p">• Event-Log Billing Engine</text>
+  <text x="518" y="234" class="p">• Consolidation &amp; Auto-Scale</text>
+  <text x="518" y="252" class="p">• GET /health (commit + roll)</text>
+  <text x="518" y="270" class="p">• systemParams.js config</text>
+
+  <!-- Database -->
+  <rect class="db" x="765" y="95" width="165" height="150" rx="12"/>
+  <text x="783" y="125" class="h">PostgreSQL DB</text>
+  <text x="783" y="145" class="tag">Neon / Supabase · DBaaS</text>
+  <text x="783" y="170" class="p">• hosts &amp; users</text>
+  <text x="783" y="188" class="p">• vms &amp; vm_events</text>
+  <text x="783" y="206" class="p">• autoscaling_groups</text>
+  <text x="783" y="224" class="p">• utilization_snapshots</text>
+
+  <!-- Optional AI -->
+  <rect class="ai" x="765" y="275" width="165" height="105" rx="12"/>
+  <text x="783" y="303" class="h">AI Sizer (Optional)</text>
+  <text x="783" y="323" class="tag">Hugging Face Free API</text>
+  <text x="783" y="346" class="p">• Plain-English → VM</text>
+  <text x="783" y="364" class="p">• Built-in NLP Fallback</text>
+
+  <!-- Arrows -->
+  <path class="arrow" d="M 207 202 L 253 202"/>
+  <path class="arrow" d="M 450 202 L 498 202"/>
+  <path class="arrow" d="M 715 170 L 763 170"/>
+  <path class="arrow" d="M 715 245 L 763 320"/>
+
+  <!-- Footer -->
+  <text x="32" y="410" class="p">Code Hosting: Public GitHub Repository · All secrets stored in platform environment variables (.env.example lists names only)</text>
+</svg>
