@@ -112,8 +112,8 @@ npm run dev               # Starts UI on http://localhost:5173
 ---
 
 ## 7. Important Links
-- **Live Frontend Demo:** `<YOUR_VERCEL_URL>`
-- **Backend `/health`:** `<YOUR_RENDER_URL>/health`
+- **Live Frontend Demo:** https://cloudhackhe.vercel.app
+- **Backend `/health`:** https://nimbuslab-api-7lgb.onrender.com/health
 - **Public GitHub Repository:** https://github.com/monudevdil0301-ux/cloudhackhe
 - **Demo Video (2–3 min):** `<YOUR_YOUTUBE_OR_DRIVE_URL>`
 
